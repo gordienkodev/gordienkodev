@@ -3,7 +3,7 @@
 
 ## Frontend Developer
 
-  - 3+ years of commercial experience.
+  - 4+ years of commercial experience.
 
   - React • Next.js • TypeScript • Redux Toolkit • Node.js
 
