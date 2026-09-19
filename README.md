@@ -3,9 +3,7 @@
 
 ## Frontend Developer
 
-  - 4+ years of commercial experience.
-
-  - React • Next.js • TypeScript • Redux Toolkit • Node.js
+  - React • Next.js • TypeScript • Redux Toolkit • Zustand • TanStack Query • Node.js
 
   - Building SaaS, dashboards and AI-powered products.
 
