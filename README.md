@@ -1,13 +1,13 @@
 # Hi there 👋
 ![Profile views](https://komarev.com/ghpvc/?username=gordienkodev&color=blue)
 
-## Frontend Developer
+## Fullstack Developer
 
   - React • Next.js • TypeScript • Redux Toolkit • Zustand • TanStack Query • Node.js
 
   - Building SaaS, dashboards and AI-powered products.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=900&lines=I+am+a+Frontend+developer;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&width=900&lines=I+am+a+Fullstack+developer;" alt="Typing SVG" />
 
 ## Languages and Tools
 
